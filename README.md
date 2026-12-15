@@ -291,12 +291,93 @@ Analysis includes:
 ---
 
 <!-- ===================================================== -->
+<!--             ANALYSIS JOURNEY & FINDINGS               -->
+<!-- ===================================================== -->
+
+**Simple query**
+
+That showed there were only 3 stores, one each in 3 separate states. It also showed that all the customers resided in those same states.
+
+After processing the initial results, I queried them on a much simpler search each to confirm nothing was left out.
+
+Those two queries were:
+
+**Query 1 — Store locations**
+
+*Insert store location query here.*
+
+**Query 2 — Customer locations**
+
+*Insert customer location query here.*
+
+Both returned the following states:
+
+| **CA** | **NY** | **TX** |
+|:---:|:---:|:---:|
+| **California** | **New York** | **Texas** |
+
+They both returned California, New York, and Texas as the only states with stores or customers in them.
+
+This is useful because it can tell us that all of our income is concentrated on our stores. This means that we could run a business analysis to explore the feasibility of expanding to online sale options in addition to our stores.
+
+---
+
+### 🏬 Store Performance Comparison
+
+It is also important for the next figures. We need to keep in mind that our New York store does between **4 to 5 times the transactions** than the other two stores.
+
+We can look into what is driving that difference while also seeing how the average sale at each store compares.
+
+For the comparison of the average sales I used the following query:
+
+*Insert average sales query here.*
+
+---
+
+### 📊 Final SQL Query Selections
+
+In the end the 5 query choices where as follows. NOTE-this is with a few confirmational side queries mixed in.
+
+<details open>
+<summary><strong>01. Geographic Locations and Store Activity</strong></summary>
+
+State locations of stores and customers and the number of orders associated with each state and number of employees.
+
+</details>
+
+<details open>
+<summary><strong>02. Total Discounts</strong></summary>
+
+Total discount over all locations and all 3 years.
+
+</details>
+
+<details open>
+<summary><strong>03. Average Sales and Discount Analysis</strong></summary>
+
+Average sale information based on state. Including sale price, discount info ie: min, max, avg, and the discounted sale information.
+
+</details>
+
+<details open>
+<summary><strong>04. Staff Sales Performance</strong></summary>
+
+Name, state, and total sold amount for each of the staff.
+
+</details>
+
+<details open>
+<summary><strong>05. Product Sales Analysis — 2018</strong></summary>
+
+Products sold sorted by quantity and total revenue after discounts for the year 2018.
+
+</details>
+
+<!-- ===================================================== -->
 <!--                 KEY BUSINESS INSIGHTS                 -->
 <!-- ===================================================== -->
-## 🔎 Analysis Journey & Business Findings
 
-
-<h2>💡 Key Business Insights</h2>
+## 💡 Key Business Insights
 
 This section will document the findings discovered through SQL analysis.
 
