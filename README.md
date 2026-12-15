@@ -322,7 +322,7 @@ This is useful because it can tell us that all of our income is concentrated on 
 
 ---
 
-### 🏬 Store Performance Comparison
+###  Store Performance Comparison
 
 It is also important for the next figures. We need to keep in mind that our New York store does between **4 to 5 times the transactions** than the other two stores.
 
@@ -347,7 +347,7 @@ this returns a table  that shows all of the stores have similar average sales.
 
 ---
 
-### 📊 Final SQL Query Selections
+###  Final SQL Query Selections
 
 In the end the 5 query choices where as follows. NOTE-this is with a few confirmational side queries mixed in.
 
@@ -369,8 +369,8 @@ Total discount over all locations and all 3 years.
 
 </details>
 <p align="center">
-  <img src="staff%20order%20revenue%20table%20script.JPG"
-       alt="Staff Order Revenue"
+  <img src="./total%20combined%20discounts%203%20years%20script.JPG"
+       alt="Total Combined Discounts Over Three Years"
        width="850">
 </p>
 <details open>
@@ -410,7 +410,7 @@ Products sold sorted by quantity and total revenue after discounts for the year 
 <!--                 KEY BUSINESS INSIGHTS                 -->
 <!-- ===================================================== -->
 
-## 💡 Key Business Insights
+##  Key Business Insights
 
 This section will document the findings discovered through SQL analysis.
 
