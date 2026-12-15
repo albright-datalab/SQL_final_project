@@ -4,7 +4,7 @@
 
 <div align="center">
 
-# 🚲 BikeStores SQL Data Analysis
+# BikeStores SQL Data Analysis
 
 ### Exploring Retail Sales Through Relational Databases & SQL
 
@@ -31,9 +31,9 @@
 
 <div align="center">
 
-| [📌 Overview](#-project-overview) | [🎯 Goals](#-project-goals) | [🗄️ Database](#️-database-structure) |
+| [ Overview](#-project-overview) | [ Goals](#-project-goals) | [🗄️ Database](#️-database-structure) |
 |:---:|:---:|:---:|
-| [📊 Analysis](#-sql-analysis) | [💡 Insights](#-key-business-insights) | [🛠️ Tools](#️-tools--technologies) |
+| [ Analysis](#-sql-analysis) | [ Insights](#-key-business-insights) | [ Tools](#️-tools--technologies) |
 
 </div>
 
@@ -43,7 +43,7 @@
 <!--                 PROJECT OVERVIEW                     -->
 <!-- ===================================================== -->
 
-<h2>📌 Project Overview</h2>
+<h2> Project Overview</h2>
 
 The **BikeStores SQL Data Analysis Project** explores a relational retail database containing information about customers, products, orders, employees, stores, and inventory.
 
@@ -74,7 +74,7 @@ The project emphasizes practical SQL development, relational database design, an
 <!--                   PROJECT GOALS                      -->
 <!-- ===================================================== -->
 
-<h2>🎯 Project Goals</h2>
+<h2> Project Goals</h2>
 
 <table>
 <tr>
@@ -90,13 +90,12 @@ The project emphasizes practical SQL development, relational database design, an
 </td>
 <td width="50%" valign="top">
 
-<h3>📊 Business Analysis</h3>
+<h3> Business Analysis</h3>
 
 - Analyze product sales and revenue.
 - Evaluate employee performance.
 - Compare store performance.
 - Explore customer purchasing behavior.
-- Investigate inventory levels.
 
 </td>
 </tr>
@@ -119,7 +118,6 @@ The project emphasizes practical SQL development, relational database design, an
 - Identify top-selling products.
 - Determine revenue contributors.
 - Compare sales across locations.
-- Recognize potential inventory issues.
 - Translate data into business findings.
 
 </td>
@@ -199,7 +197,7 @@ The following diagram illustrates the primary and foreign key relationships betw
 <!--                    SQL ANALYSIS                      -->
 <!-- ===================================================== -->
 
-<h2>📊 SQL Analysis</h2>
+<h2>SQL Analysis</h2>
 
 The project explores several business questions using SQL queries and relational data analysis.
 
@@ -238,7 +236,7 @@ Analysis includes:
 </details>
 
 <details>
-<summary><b>🏬 03. Store Performance Analysis</b></summary>
+<summary><b> 03. Store Performance Analysis</b></summary>
 
 **Objective:** Compare sales performance across store locations.
 
@@ -272,7 +270,7 @@ Analysis includes:
 </details>
 
 <details>
-<summary><b>📦 05. Inventory Analysis</b></summary>
+<summary><b> 05. Inventory Analysis</b></summary>
 
 **Objective:** Examine inventory distribution and product availability.
 
@@ -457,7 +455,7 @@ This section will document the findings discovered through SQL analysis.
 <!--                 TOOLS & TECHNOLOGIES                  -->
 <!-- ===================================================== -->
 
-<h2>🛠️ Tools & Technologies</h2>
+<h2> Tools & Technologies</h2>
 
 <div align="center">
 
