@@ -1,397 +1,350 @@
-# SQL_final_project
-Final project from the  SQL class. It showcases database queries in business developement
-BikeStores SQL Data Analysis Project
+<!-- ===================================================== -->
+<!--                 PROJECT HEADER                      -->
+<!-- ===================================================== -->
 
-Project Overview
+<div align="center">
 
-This project uses SQL and SQLite to explore and analyze the BikeStores relational database. The goal is to practice SQL querying, database management, and data analysis while extracting meaningful business insights from retail sales data.
+# 🚲 BikeStores SQL Data Analysis
 
-The project focuses on analyzing product performance, sales revenue, customer activity, store performance, and employee sales.
+### Exploring Retail Sales Through Relational Databases & SQL
 
-Project Goals
+<p>
+  A data analytics project using SQLite, SQL, and Python to explore
+  product performance, customer activity, employee sales, and store operations.
+</p>
 
-The primary objectives of this project are to:
+<br>
 
-Import and organize the original BikeStores CSV datasets into a relational SQLite database.
+<img src="https://img.shields.io/badge/Database-SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white">
+<img src="https://img.shields.io/badge/Language-SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white">
+<img src="https://img.shields.io/badge/Language-Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
+<img src="https://img.shields.io/badge/Environment-Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white">
+<img src="https://img.shields.io/badge/IDE-DBeaver-382923?style=for-the-badge">
 
-Establish primary keys and foreign key relationships between tables.
+</div>
 
-Develop SQL queries using JOINs, aggregate functions, subqueries, and Common Table Expressions (CTEs).
+---
 
-Analyze product sales, discounted revenue, and sales volume.
+<!-- ===================================================== -->
+<!--                   NAVIGATION                         -->
+<!-- ===================================================== -->
 
-Evaluate employee and store sales performance.
+<div align="center">
 
-Identify trends and patterns that could support business decisions.
+| [📌 Overview](#-project-overview) | [🎯 Goals](#-project-goals) | [🗄️ Database](#️-database-structure) |
+|:---:|:---:|:---:|
+| [📊 Analysis](#-sql-analysis) | [💡 Insights](#-key-business-insights) | [🛠️ Tools](#️-tools--technologies) |
 
-Strengthen practical SQL skills through real-world business analysis.
+</div>
 
-Database Structure
+---
 
-The project uses nine interconnected tables containing information about customers, products, employees, stores, orders, and inventory.
+<!-- ===================================================== -->
+<!--                 PROJECT OVERVIEW                     -->
+<!-- ===================================================== -->
 
-Tables
+<h2>📌 Project Overview</h2>
 
-Table
+The **BikeStores SQL Data Analysis Project** explores a relational retail database containing information about customers, products, orders, employees, stores, and inventory.
 
-Description
+Using SQL and SQLite, this project examines business performance and extracts meaningful insights from transactional sales data.
 
-customers
+The project emphasizes practical SQL development, relational database design, and business-focused data analysis.
 
-Customer names and contact information.
+<table>
+<tr>
+<td align="center" width="33%">
+<h2>9</h2>
+<b>Database Tables</b>
+</td>
+<td align="center" width="33%">
+<h2>11</h2>
+<b>Foreign Key Relationships</b>
+</td>
+<td align="center" width="33%">
+<h2>SQL</h2>
+<b>Data Analysis</b>
+</td>
+</tr>
+</table>
 
-orders
+---
 
-Customer orders, order dates, and associated store and staff information.
+<!-- ===================================================== -->
+<!--                   PROJECT GOALS                      -->
+<!-- ===================================================== -->
 
-order_items
+<h2>🎯 Project Goals</h2>
 
-Individual products included in each order, including quantity, list price, and discount.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-products
+<h3>🗄️ Database Development</h3>
 
-Product names, prices, brands, and categories.
+- Import original BikeStores CSV datasets.
+- Build a relational SQLite database.
+- Establish primary and foreign keys.
+- Understand table relationships and database design.
 
-brands
+</td>
+<td width="50%" valign="top">
 
-Product brand information.
+<h3>📊 Business Analysis</h3>
 
-categories
+- Analyze product sales and revenue.
+- Evaluate employee performance.
+- Compare store performance.
+- Explore customer purchasing behavior.
+- Investigate inventory levels.
 
-Product category information.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-stocks
+<h3>💻 SQL Development</h3>
 
-Product inventory quantities by store.
+- Practice multi-table JOINs.
+- Use aggregate functions.
+- Develop subqueries and CTEs.
+- Apply filtering and sorting.
+- Calculate discounted sales revenue.
 
-stores
+</td>
+<td width="50%" valign="top">
 
-Store names, locations, and contact information.
+<h3>📈 Business Insights</h3>
 
-staffs
+- Identify top-selling products.
+- Determine revenue contributors.
+- Compare sales across locations.
+- Recognize potential inventory issues.
+- Translate data into business findings.
 
-Employee information and store assignments.
+</td>
+</tr>
+</table>
 
-Table Relationships
+---
 
-The database uses primary keys (PK) and foreign keys (FK) to maintain relationships between tables.
+<!-- ===================================================== -->
+<!--                 DATABASE STRUCTURE                   -->
+<!-- ===================================================== -->
 
-Primary Table
+<h2>🗄️ Database Structure</h2>
 
-Primary Key
+The BikeStores database consists of nine interconnected tables organized around retail transactions, product information, customer records, and store operations.
 
-Related Table
+<h3>📋 Database Tables</h3>
 
-Foreign Key
+<table>
+<thead>
+<tr>
+<th>Table</th>
+<th>Description</th>
+<th>Primary Key</th>
+</tr>
+</thead>
+<tbody>
+<tr><td><code>customers</code></td><td>Customer contact information</td><td>customer_id</td></tr>
+<tr><td><code>orders</code></td><td>Customer orders and transaction details</td><td>order_id</td></tr>
+<tr><td><code>order_items</code></td><td>Products, quantities, prices, and discounts</td><td>order_id + item_id</td></tr>
+<tr><td><code>products</code></td><td>Product names, prices, brands, and categories</td><td>product_id</td></tr>
+<tr><td><code>brands</code></td><td>Product brand information</td><td>brand_id</td></tr>
+<tr><td><code>categories</code></td><td>Product category information</td><td>category_id</td></tr>
+<tr><td><code>stocks</code></td><td>Inventory quantities by store and product</td><td>store_id + product_id</td></tr>
+<tr><td><code>stores</code></td><td>Store names and locations</td><td>store_id</td></tr>
+<tr><td><code>staffs</code></td><td>Employee and management information</td><td>staff_id</td></tr>
+</tbody>
+</table>
 
-customers
+<h3>🔗 Entity Relationship Diagram (ERD)</h3>
 
-customer_id
+The following diagram illustrates the primary and foreign key relationships between the database tables.
 
-orders
+<div align="center">
 
-customer_id
+<!-- Replace this image path with your actual ERD image -->
 
-stores
+<img src="images/bikestores_erd.png" width="100%" alt="BikeStores Entity Relationship Diagram">
 
-store_id
+<sub>Figure 1. BikeStores relational database schema.</sub>
 
-orders
+</div>
 
-store_id
+<h3>Relationship Summary</h3>
 
-staffs
+| Relationship | Connection |
+|:---|:---|
+| Customers → Orders | One-to-Many |
+| Stores → Orders | One-to-Many |
+| Staffs → Orders | One-to-Many |
+| Stores → Staffs | One-to-Many |
+| Staffs → Staffs | Self-referencing management relationship |
+| Orders → Order Items | One-to-Many |
+| Products → Order Items | One-to-Many |
+| Brands → Products | One-to-Many |
+| Categories → Products | One-to-Many |
+| Stores → Stocks | One-to-Many |
+| Products → Stocks | One-to-Many |
 
-staff_id
+**Composite Primary Keys:**
+- `order_items`: order_id + item_id
+- `stocks`: store_id + product_id
 
-orders
+---
 
-staff_id
+<!-- ===================================================== -->
+<!--                    SQL ANALYSIS                      -->
+<!-- ===================================================== -->
 
-stores
+<h2>📊 SQL Analysis</h2>
 
-store_id
+The project explores several business questions using SQL queries and relational data analysis.
 
-staffs
+<details>
+<summary><b>🚲 01. Product Sales Analysis</b></summary>
 
-store_id
-
-staffs
-
-staff_id
-
-staffs
-
-manager_id
-
-orders
-
-order_id
-
-order_items
-
-order_id
-
-products
-
-product_id
-
-order_items
-
-product_id
-
-brands
-
-brand_id
-
-products
-
-brand_id
-
-categories
-
-category_id
-
-products
-
-category_id
-
-stores
-
-store_id
-
-stocks
-
-store_id
-
-products
-
-product_id
-
-stocks
-
-product_id
-
-Composite Primary Keys:
-
-order_items: order_id + item_id
-
-stocks: store_id + product_id
-
-Database Schema / ERD
-
-<!-- Add your database relationship diagram here -->
-
-
-
-The ERD illustrates the relationships between the nine database tables.
-
-SQL Analysis and Queries
-
-This section documents the SQL queries developed throughout the project and summarizes the business questions they address.
-
-1. Product Sales Analysis
-
-Objective: Identify the best-performing products based on sales volume and revenue.
+**Objective:** Identify the products generating the greatest sales volume and revenue.
 
 Analysis includes:
+- Total units sold by product.
+- Total discounted revenue by product.
+- Best-performing products by sales volume.
+- Revenue comparisons across products.
 
-Total units sold by product.
+**SQL Concepts:**
 
-Total discounted revenue by product.
+`JOIN` · `SUM()` · `COUNT()` · `GROUP BY` · `ORDER BY` · `ROUND()`
 
-Product rankings by sales volume.
+</details>
 
-Product rankings by revenue.
+<details>
+<summary><b>👥 02. Employee Sales Performance</b></summary>
 
-SQL concepts:
-
-JOIN
-
-SUM()
-
-COUNT()
-
-GROUP BY
-
-ORDER BY
-
-ROUND()
-
-2. Employee Sales Performance
-
-Objective: Evaluate employee sales performance and identify which staff members generate the most revenue.
+**Objective:** Evaluate employee performance based on total sales revenue.
 
 Analysis includes:
+- Total sales by employee.
+- Employee sales rankings.
+- Sales performance by store.
+- Revenue comparisons across employees.
 
-Total sales by employee.
+**SQL Concepts:**
 
-Employee sales rankings.
+`JOIN` · `SUM()` · `GROUP BY` · `CTEs` · String Concatenation
 
-Sales performance by store and state.
+</details>
 
-SQL concepts:
+<details>
+<summary><b>🏬 03. Store Performance Analysis</b></summary>
 
-Multiple table JOINs.
-
-Aggregate functions.
-
-Common Table Expressions (CTEs).
-
-String concatenation.
-
-3. Store Performance Analysis
-
-Objective: Compare sales performance across different store locations.
+**Objective:** Compare sales performance across store locations.
 
 Analysis includes:
+- Total revenue by store.
+- Sales by state.
+- Average order value.
+- Store performance comparisons.
 
-Total revenue by store.
+**SQL Concepts:**
 
-Sales performance by state.
+`JOIN` · `SUM()` · `AVG()` · `GROUP BY` · `ORDER BY`
 
-Average order value.
+</details>
 
-Comparison of store performance.
+<details>
+<summary><b>🛒 04. Customer and Order Analysis</b></summary>
 
-SQL concepts:
-
-JOIN
-
-SUM()
-
-AVG()
-
-GROUP BY
-
-ORDER BY
-
-4. Customer and Order Analysis
-
-Objective: Examine customer purchasing behavior and order activity.
+**Objective:** Explore customer purchasing behavior and transaction activity.
 
 Analysis includes:
+- Total orders by customer.
+- Customer purchase frequency.
+- Average order value.
+- High-value customer identification.
 
-Total orders by customer.
+**SQL Concepts:**
 
-Customer purchase frequency.
+`JOIN` · `COUNT()` · `SUM()` · Subqueries · CTEs
 
-Average order value.
+</details>
 
-Identification of high-value customers.
+<details>
+<summary><b>📦 05. Inventory Analysis</b></summary>
 
-SQL concepts:
-
-Aggregate functions.
-
-Multiple JOINs.
-
-Subqueries.
-
-CTEs.
-
-5. Inventory Analysis
-
-Objective: Evaluate product inventory levels across store locations.
+**Objective:** Examine inventory distribution and product availability.
 
 Analysis includes:
+- Inventory quantities by store.
+- Products with low inventory.
+- Inventory distribution across locations.
+- High-selling products with potentially low stock.
 
-Current stock quantities.
+**SQL Concepts:**
 
-Products with low inventory.
+`JOIN` · `WHERE` · `GROUP BY` · Aggregate Functions
 
-Inventory distribution by store.
+</details>
 
-Products with high sales and potentially low inventory.
+---
 
-SQL concepts:
+<!-- ===================================================== -->
+<!--                 KEY BUSINESS INSIGHTS                 -->
+<!-- ===================================================== -->
 
-JOINs.
+<h2>💡 Key Business Insights</h2>
 
-Filtering with WHERE.
+This section will document the findings discovered through SQL analysis.
 
-Aggregate functions.
+<table>
+<thead>
+<tr>
+<th>Business Question</th>
+<th>Finding</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Which products generate the most revenue?</td>
+<td><i>To be determined</i></td>
+</tr>
+<tr>
+<td>Which products sell the most units?</td>
+<td><i>To be determined</i></td>
+</tr>
+<tr>
+<td>Which employees generate the most revenue?</td>
+<td><i>To be determined</i></td>
+</tr>
+<tr>
+<td>Which store locations perform best?</td>
+<td><i>To be determined</i></td>
+</tr>
+<tr>
+<td>Which customers place the most orders?</td>
+<td><i>To be determined</i></td>
+</tr>
+<tr>
+<td>Which products have the lowest inventory?</td>
+<td><i>To be determined</i></td>
+</tr>
+</tbody>
+</table>
 
-Conditional expressions.
+---
 
-Key Business Insights
+<!-- ===================================================== -->
+<!--                 TOOLS & TECHNOLOGIES                  -->
+<!-- ===================================================== -->
 
-This section will summarize the most important findings from the SQL analysis.
+<h2>🛠️ Tools & Technologies</h2>
 
-Examples of insights to document:
+<div align="center">
 
-Which products generate the highest total revenue?
-
-Which products sell the greatest number of units?
-
-Which employees generate the most sales?
-
-Which store locations perform best?
-
-Which customers place the most orders?
-
-Are there products with high sales volume but low inventory?
-
-<!-- Add actual findings after completing each analysis. -->
-
-Tools and Technologies
-
-SQLite: Relational database management.
-
-SQL: Data querying and analysis.
-
-Python: CSV data preparation and database creation.
-
-Google Colab: Python development environment.
-
-DBeaver: Database management and ERD visualization.
-
-GitHub: Project documentation and version control.
-
-Project Structure
-
-BikeStores-SQL-Project/
-│
-├── data/
-│   ├── customers.csv
-│   ├── orders.csv
-│   ├── order_items.csv
-│   ├── products.csv
-│   ├── brands.csv
-│   ├── categories.csv
-│   ├── stocks.csv
-│   ├── stores.csv
-│   └── staffs.csv
-│
-├── database/
-│   └── BikeStores_Relational.db
-│
-├── images/
-│   └── bikestores_erd.png
-│
-├── queries/
-│   ├── product_analysis.sql
-│   ├── staff_analysis.sql
-│   ├── store_analysis.sql
-│   ├── customer_analysis.sql
-│   └── inventory_analysis.sql
-│
-└── README.md
-
-Conclusion
-
-This project demonstrates the application of relational database design and SQL analysis to a retail business dataset. Through structured queries and data exploration, the project aims to identify meaningful patterns in sales, products, customers, employees, and store performance.
-
-It also serves as a practical demonstration of SQL skills, including relational joins, aggregations, subqueries, and CTEs.
-
-Future Improvements
-
-Create additional queries to explore sales trends over time.
-
-Analyze monthly and yearly revenue.
-
-Compare product and brand profitability.
-
-Develop visualizations and dashboards.
-
-Expand analysis to identify seasonal sales patterns.
+| Tool | Purpose |
+|:---|:---|
+| **SQLite** | Relational database management |
+| **SQL** | Data querying and analysis |
+| **Python** | CSV processing and
