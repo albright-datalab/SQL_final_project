@@ -1,0 +1,4 @@
+"state","count(DISTINCT s.store_id)","COUNT(DISTINCT c.customer_id)"
+CA,1,284
+NY,1,1019
+TX,1,142
