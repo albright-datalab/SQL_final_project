@@ -1,49 +1,25 @@
-<!-- ===================================================== -->
-<!--                 PROJECT HEADER                      -->
-<!-- ===================================================== -->
-
-<div align="center">
-
 # BikeStores SQL Data Analysis
 
 ### Exploring Retail Sales Through Relational Databases & SQL
 
-<p>
   A data analytics project using SQLite, SQL, and Python to explore
   product performance, customer activity, employee sales, and store operations.
-</p>
 
-<br>
-
-<img src="https://img.shields.io/badge/Database-SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white">
-<img src="https://img.shields.io/badge/Language-SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white">
-<img src="https://img.shields.io/badge/Language-Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
-<img src="https://img.shields.io/badge/Environment-Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white">
-<img src="https://img.shields.io/badge/IDE-DBeaver-382923?style=for-the-badge">
-
-</div>
+![](https://img.shields.io/badge/Database-SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![](https://img.shields.io/badge/Language-SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![](https://img.shields.io/badge/Language-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![](https://img.shields.io/badge/Environment-Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
+![](https://img.shields.io/badge/IDE-DBeaver-382923?style=for-the-badge)
 
 ---
-
-<!-- ===================================================== -->
-<!--                   NAVIGATION                         -->
-<!-- ===================================================== -->
-
-<div align="center">
 
 | [ Overview](#-project-overview) | [ Goals](#-project-goals) | [Database](#️-database-structure) |
 |:---:|:---:|:---:|
 | [ Analysis](#-sql-analysis) | [ Insights](#-key-business-insights) | [ Tools](#️-tools--technologies) |
 
-</div>
-
 ---
 
-<!-- ===================================================== -->
-<!--                 PROJECT OVERVIEW                     -->
-<!-- ===================================================== -->
-
-<h2> Project Overview</h2>
+# Project Overview
 
 The **BikeStores SQL Data Analysis Project** explores a relational retail database containing information about customers, products, orders, employees, stores, and inventory.
 
@@ -53,16 +29,16 @@ The project emphasizes practical SQL development, relational database design, an
 
 <table>
 <tr>
-<td align="center" width="33%">
-<h2>9</h2>
+<td width="33%">
+# 9
 <b>Database Tables</b>
 </td>
-<td align="center" width="33%">
-<h2>11</h2>
+<td width="33%">
+# 11
 <b>Foreign Key Relationships</b>
 </td>
-<td align="center" width="33%">
-<h2>SQL</h2>
+<td width="33%">
+# SQL
 <b>Data Analysis</b>
 </td>
 </tr>
@@ -70,17 +46,15 @@ The project emphasizes practical SQL development, relational database design, an
 
 ---
 
-<!-- ===================================================== -->
-<!--                   PROJECT GOALS                      -->
-<!-- ===================================================== -->
+---
 
-<h2> Project Goals</h2>
+# Project Goals
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<h3>🗄️ Database Development</h3>
+##  Database Development
 
 - Import original BikeStores CSV datasets.
 - Build a relational SQLite database.
@@ -90,7 +64,7 @@ The project emphasizes practical SQL development, relational database design, an
 </td>
 <td width="50%" valign="top">
 
-<h3> Business Analysis</h3>
+## Business Analysis
 
 - Analyze product sales and revenue.
 - Evaluate employee performance.
@@ -102,7 +76,7 @@ The project emphasizes practical SQL development, relational database design, an
 <tr>
 <td width="50%" valign="top">
 
-<h3>💻 SQL Development</h3>
+##  SQL Development
 
 - Practice multi-table JOINs.
 - Use aggregate functions.
@@ -113,7 +87,7 @@ The project emphasizes practical SQL development, relational database design, an
 </td>
 <td width="50%" valign="top">
 
-<h3>Business Insights</h3>
+## Business Insights
 
 - Identify top-selling products.
 - Determine revenue contributors.
@@ -126,15 +100,13 @@ The project emphasizes practical SQL development, relational database design, an
 
 ---
 
-<!-- ===================================================== -->
-<!--                 DATABASE STRUCTURE                   -->
-<!-- ===================================================== -->
+---
 
-<h2> Database Structure</h2>
+# Database Structure
 
-The BikeStores database consists of nine interconnected tables organized around retail transactions, product information, customer records, and store operations.  The dataset was located on kaggle.com and was not organized into a database upon retrieval. 
+The BikeStores database consists of nine interconnected tables organized around retail transactions, product information, customer records, and store operations.  The dataset was located on kaggle.com and was not organized into a database upon retrieval.
 
-<h3> Database Tables</h3>
+## Database Tables
 
 <table>
 <thead>
@@ -157,21 +129,15 @@ The BikeStores database consists of nine interconnected tables organized around 
 </tbody>
 </table>
 
-<h3>🔗 Entity Relationship Diagram (ERD)</h3>
+##  Entity Relationship Diagram (ERD)
 
 The following diagram illustrates the primary and foreign key relationships between the database tables.
 
-<div align="center">
+## Entity Relationship Diagram (ERD)
 
-<h3>Entity Relationship Diagram (ERD)</h3>
+![BikeStores Relational Database Diagram](./relational_diagram.JPG)
 
-<p align="center">
-  <img src="./relational_diagram.JPG"
-       alt="BikeStores Relational Database Diagram"
-       width="900">
-</p>
-
-<h3>Relationship Summary</h3>
+## Relationship Summary
 
 | Relationship | Connection |
 |:---|:---|
@@ -193,16 +159,16 @@ The following diagram illustrates the primary and foreign key relationships betw
 
 ---
 
-<!-- ===================================================== -->
-<!--                    SQL ANALYSIS                      -->
-<!-- ===================================================== -->
+---
 
-<h2>SQL Analysis</h2>
+# SQL Analysis
 
 The project explores several business questions using SQL queries and relational data analysis.
 
-<details>
-<summary><b>🚲 01. Product Sales Analysis</b></summary>
+
+---
+
+###  01. Product Sales Analysis
 
 **Objective:** Identify the products generating the greatest sales volume and revenue.
 
@@ -216,10 +182,10 @@ Analysis includes:
 
 `JOIN` · `SUM()` · `COUNT()` · `GROUP BY` · `ORDER BY` · `ROUND()`
 
-</details>
 
-<details>
-<summary><b>👥 02. Employee Sales Performance</b></summary>
+---
+
+###  02. Employee Sales Performance
 
 **Objective:** Evaluate employee performance based on total sales revenue.
 
@@ -233,10 +199,10 @@ Analysis includes:
 
 `JOIN` · `SUM()` · `GROUP BY` · `CTEs` · String Concatenation
 
-</details>
 
-<details>
-<summary><b> 03. Store Performance Analysis</b></summary>
+---
+
+###  03. Store Performance Analysis
 
 **Objective:** Compare sales performance across store locations.
 
@@ -253,25 +219,17 @@ Analysis includes:
 JOIN · SUM() · COUNT() · AVG() · Aggregate Functions · GROUP BY · ORDER BY · ROUND()· CTEs
 ---
 
-<!-- ===================================================== -->
-<!--             ANALYSIS JOURNEY & FINDINGS               -->
-<!-- ===================================================== -->
-
 **Simple query**
 
-I started with a query that showed there were only 3 stores, one each in 3 separate states. It also showed that all the customers resided in those same states. This surprised me as I was expecting to see additional customers outside of the states with stores in them. 
+I started with a query that showed there were only 3 stores, one each in 3 separate states. It also showed that all the customers resided in those same states. This surprised me as I was expecting to see additional customers outside of the states with stores in them.
 
 After processing the initial results, I queried them on a much simpler search each to confirm nothing was left out.
 
-Those two queries are shown below my initial query. This was to confirm that the data was not being filtered out by my initial script. 
+Those two queries are shown below my initial query. This was to confirm that the data was not being filtered out by my initial script.
 
 **Query 1 — Store locations**
 
-<p align="center">
-  <img src="store%20and%20customer%20state%20location%20script.JPG"
-       alt="Store and Customer State Locations"
-       width="850">
-</p>
+![Store and Customer State Locations](store%20and%20customer%20state%20location%20script.JPG)
 
 **Query 2 — Customer locations**
 
@@ -281,9 +239,9 @@ Both returned the following states:
 |:---:|:---:|:---:|
 | **California** | **New York** | **Texas** |
 
-They both returned California, New York, and Texas as the only states with stores or customers in them. 
+They both returned California, New York, and Texas as the only states with stores or customers in them.
 
-This is useful because it can tell us that all of our income is concentrated on our stores. This means that we could run a business analysis to explore the feasibility of expanding to online sale options in addition to our stores. 
+This is useful because it can tell us that all of our income is concentrated on our stores. This means that we could run a business analysis to explore the feasibility of expanding to online sale options in addition to our stores.
 
 ---
 
@@ -295,20 +253,11 @@ We can look into what is driving that difference while also seeing how the avera
 
 For the comparison of the average sales I used the following query:
 
-<p align="center">
-  <img src="./average%20sale%20per%20store%20script.JPG"
-       alt="Average Sale Per Store SQL Query"
-       width="850">
-</p>
+![Average Sale Per Store SQL Query](./average%20sale%20per%20store%20script.JPG)
 
+this returns a table  that shows all of the stores have similar average sales, with New York having a marginally higher discount amount per sale of 10 dollars.
 
-this returns a table  that shows all of the stores have similar average sales, with New York having a marginally higher discount amount per sale of 10 dollars. 
-
-<p align="center">
-  <img src="./average%20sale%20table.JPG"
-       alt="Average Sale Table Results"
-       width="850">
-</p>
+![Average Sale Table Results](./average%20sale%20table.JPG)
 
 ---
 
@@ -316,108 +265,79 @@ this returns a table  that shows all of the stores have similar average sales, w
 
 In the end the 5 query choices where as follows. NOTE-this is with a few confirmational side queries mixed in.
 
-<details open>
-<summary><strong>01. Geographic Locations and Store Activity</strong></summary>
+
+---
+
+### 01. Geographic Locations and Store Activity
 
 State locations of stores and customers and the number of orders associated with each state and number of employees.
 
-</details>
-<p align="center">
-  <img src="store%20and%20customer%20state%20location%20script.JPG"
-       alt="Store and Customer State Locations"
-       width="850">
-</p>
-<details open>
-<summary><strong>02. Total Discounts</strong></summary>
+
+![Store and Customer State Locations](store%20and%20customer%20state%20location%20script.JPG)
+
+
+---
+
+### 02. Total Discounts
 
 Total discount over all locations and all 3 years.
 
-</details>
-<p align="center">
-  <img src="./combined%20discounts%203%20years%20script.JPG"
-       alt="Combined Discounts Over Three Years SQL Query"
-       width="850">
-</p>
 
+![Combined Discounts Over Three Years SQL Query](./combined%20discounts%203%20years%20script.JPG)
 
-  <img src="./total%20discounted%20table.JPG"
-       alt="Total Discounted Table"
-       width="850">
-</p>
+![Total Discounted Table](./total%20discounted%20table.JPG)
 
-This information shows that we are actually seeing fairly high amounts of discounts being accumulated over the 3 years of data we have. Expanding from here I decided I would want to see how the discount value broke down per state. 
-
-
+This information shows that we are actually seeing fairly high amounts of discounts being accumulated over the 3 years of data we have. Expanding from here I decided I would want to see how the discount value broke down per state.
 
 ___
 
 
+---
 
-<details open>
-<summary><strong>03. Average Sales and Discount Analysis</strong></summary>
+### 03. Average Sales and Discount Analysis
 
 Average sale information based on state. Including sale price, discount info ie: min, max, avg, and the discounted sale information.
 
-</details>
-<p align="center">
-  <img src="discount%20details%20based%20on%20state%20script.JPG"
-       alt="Discount Details Based on State"
-       width="850">
-</p>
 
-<p align="center">
-  <img src="./total%20discounted%20by%20state%20table.JPG"
-       alt="Total Discounted by State Table"
-       width="850">
-</p>
+![Discount Details Based on State](discount%20details%20based%20on%20state%20script.JPG)
+
+![Total Discounted by State Table](./total%20discounted%20by%20state%20table.JPG)
 
 when we divide the discounts by state we can see that New York has the lions share of the discounts. This is possibly in line with the fact that it also has the majority of the sales but it may be worthwhile to dig deeper in into the statistics and see if they are are giving more discounts per sale and if that is driving their performance. As we saw in the table in the previous section New York does do 10 dollars more of discounts on average.
 
 ___
-<details open>
-<summary><strong>04. Staff Sales Performance</strong></summary>
+
+---
+
+### 04. Staff Sales Performance
 
 Name, state, and total sold amount for each of the staff.
 
-</details>
-<p align="center">
-  <img src="staff%20order%20revenue%20table%20script.JPG"
-       alt="Staff Order Revenue"
-       width="850">
-</p>
 
-<p align="center">
-  <img src="./Staff%20orders%20table.JPG"
-       alt="Staff Orders Table"
-       width="850">
-</p>
-I was surprised to see that there are only 6 employees listed with sales, but then it made more sense after reviewing the data and parsing out that there are 10 total employees and the other 4 are management.  
+![Staff Order Revenue](staff%20order%20revenue%20table%20script.JPG)
+
+![Staff Orders Table](./Staff%20orders%20table.JPG)
+
+I was surprised to see that there are only 6 employees listed with sales, but then it made more sense after reviewing the data and parsing out that there are 10 total employees and the other 4 are management.
 ___
-<details open>
-<summary><strong>05. Product Sales Analysis — 2018</strong></summary>
+
+---
+
+### 05. Product Sales Analysis — 2018
 
 Products sold sorted by quantity and total revenue after discounts for the year 2018.
 
-</details>
-<p align="center">
-  <img src="2018%20item%20sales%20and%20post%20discount%20revenue%20script.JPG"
-       alt="2018 Item Sales and Post Discount Revenue"
-       width="850">
-</p>
 
-<p align="center">
-  <img src="./2018%20product%20revenue%20table.JPG"
-       alt="2018 Product Revenue Table"
-       width="850">
-</p>
-This table ends up with 300 entries and it shows that there is a not a specific item that is being sold in high quantities or generating significantly more revenue than other items.  
+![2018 Item Sales and Post Discount Revenue](2018%20item%20sales%20and%20post%20discount%20revenue%20script.JPG)
+
+![2018 Product Revenue Table](./2018%20product%20revenue%20table.JPG)
+
+This table ends up with 300 entries and it shows that there is a not a specific item that is being sold in high quantities or generating significantly more revenue than other items.
 ___
 
-<!-- ===================================================== -->
-<!--                 KEY BUSINESS INSIGHTS                 -->
-<!-- ===================================================== -->
+---
 
-##  Key Business Insights
+## Key Business Insights
 
 This section will document the findings discovered through SQL analysis.
 
@@ -458,13 +378,9 @@ This section will document the findings discovered through SQL analysis.
 
 ---
 
-<!-- ===================================================== -->
-<!--                 TOOLS & TECHNOLOGIES                  -->
-<!-- ===================================================== -->
+---
 
-<h2> Tools & Technologies</h2>
-
-<div align="center">
+# Tools & Technologies
 
 | Tool | Purpose |
 |:---|:---|
