@@ -337,44 +337,10 @@ ___
 
 ---
 
-## Key Business Insights
+## Final thoughts and insights
 
-This section will document the findings discovered through SQL analysis.
+The information within the tables bloomed into a very different picture than I had originally expected. The company appears to run very lean on employees and locations. It is most likely a more niche focused business than a broad bike seller. They have expensive products and serve a constrained area. They do generate what appears to be substantial income even with habitual discounts. I was constantly surprised by the results of the queries and adapted my scripts to explore in new directions as the information was revealed. 
 
-<table>
-<thead>
-<tr>
-<th>Business Question</th>
-<th>Finding</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Which products generate the most revenue?</td>
-<td><i>To be determined</i></td>
-</tr>
-<tr>
-<td>Which products sell the most units?</td>
-<td><i>To be determined</i></td>
-</tr>
-<tr>
-<td>Which employees generate the most revenue?</td>
-<td><i>To be determined</i></td>
-</tr>
-<tr>
-<td>Which store locations perform best?</td>
-<td><i>To be determined</i></td>
-</tr>
-<tr>
-<td>Which customers place the most orders?</td>
-<td><i>To be determined</i></td>
-</tr>
-<tr>
-<td>Which products have the lowest inventory?</td>
-<td><i>To be determined</i></td>
-</tr>
-</tbody>
-</table>
 
 ---
 
