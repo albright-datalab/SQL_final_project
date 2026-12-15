@@ -132,7 +132,7 @@ The project emphasizes practical SQL development, relational database design, an
 
 <h2> Database Structure</h2>
 
-The BikeStores database consists of nine interconnected tables organized around retail transactions, product information, customer records, and store operations.
+The BikeStores database consists of nine interconnected tables organized around retail transactions, product information, customer records, and store operations.  The dataset was located on kaggle.com and was not organized into a database upon retrieval. 
 
 <h3> Database Tables</h3>
 
@@ -241,51 +241,16 @@ Analysis includes:
 **Objective:** Compare sales performance across store locations.
 
 Analysis includes:
-- Total revenue by store.
 - Sales by state.
 - Average order value.
+- Average discount information.
 - Store performance comparisons.
+- Staff performance comparisons
+- Product sales information for 2018
 
 **SQL Concepts:**
 
-`JOIN` · `SUM()` · `AVG()` · `GROUP BY` · `ORDER BY`
-
-</details>
-
-<details>
-<summary><b>🛒 04. Customer and Order Analysis</b></summary>
-
-**Objective:** Explore customer purchasing behavior and transaction activity.
-
-Analysis includes:
-- Total orders by customer.
-- Customer purchase frequency.
-- Average order value.
-- High-value customer identification.
-
-**SQL Concepts:**
-
-`JOIN` · `COUNT()` · `SUM()` · Subqueries · CTEs
-
-</details>
-
-<details>
-<summary><b> 05. Inventory Analysis</b></summary>
-
-**Objective:** Examine inventory distribution and product availability.
-
-Analysis includes:
-- Inventory quantities by store.
-- Products with low inventory.
-- Inventory distribution across locations.
-- High-selling products with potentially low stock.
-
-**SQL Concepts:**
-
-`JOIN` · `WHERE` · `GROUP BY` · Aggregate Functions
-
-</details>
-
+JOIN · SUM() · COUNT() · AVG() · Aggregate Functions · GROUP BY · ORDER BY · ROUND()· CTEs
 ---
 
 <!-- ===================================================== -->
@@ -294,11 +259,11 @@ Analysis includes:
 
 **Simple query**
 
-That showed there were only 3 stores, one each in 3 separate states. It also showed that all the customers resided in those same states.
+I started with a query that showed there were only 3 stores, one each in 3 separate states. It also showed that all the customers resided in those same states. This surprised me as I was expecting to see additional customers outside of the states with stores in them. 
 
 After processing the initial results, I queried them on a much simpler search each to confirm nothing was left out.
 
-Those two queries were:
+Those two queries are shown below my initial query. This was to confirm that the data was not being filtered out by my initial script. 
 
 **Query 1 — Store locations**
 
@@ -337,7 +302,7 @@ For the comparison of the average sales I used the following query:
 </p>
 
 
-this returns a table  that shows all of the stores have similar average sales. 
+this returns a table  that shows all of the stores have similar average sales, with New York having a marginally higher discount amount per sale of 10 dollars. 
 
 <p align="center">
   <img src="./average%20sale%20table.JPG"
@@ -384,6 +349,7 @@ This information shows that we are actually seeing fairly high amounts of discou
 
 
 
+___
 
 
 
@@ -404,6 +370,10 @@ Average sale information based on state. Including sale price, discount info ie:
        alt="Total Discounted by State Table"
        width="850">
 </p>
+
+when we divide the discounts by state we can see that New York has the lions share of the discounts. This is possibly in line with the fact that it also has the majority of the sales but it may be worthwhile to dig deeper in into the statistics and see if they are are giving more discounts per sale and if that is driving their performance. As we saw in the table in the previous section New York does do 10 dollars more of discounts on average.
+
+___
 <details open>
 <summary><strong>04. Staff Sales Performance</strong></summary>
 
@@ -421,6 +391,8 @@ Name, state, and total sold amount for each of the staff.
        alt="Staff Orders Table"
        width="850">
 </p>
+I was surprised to see that there are only 6 employees listed with sales, but then it made more sense after reviewing the data and parsing out that there are 10 total employees and the other 4 are management.  
+___
 <details open>
 <summary><strong>05. Product Sales Analysis — 2018</strong></summary>
 
@@ -438,6 +410,9 @@ Products sold sorted by quantity and total revenue after discounts for the year 
        alt="2018 Product Revenue Table"
        width="850">
 </p>
+This table ends up with 300 entries and it shows that there is a not a specific item that is being sold in high quantities or generating significantly more revenue than other items.  
+___
+
 <!-- ===================================================== -->
 <!--                 KEY BUSINESS INSIGHTS                 -->
 <!-- ===================================================== -->
