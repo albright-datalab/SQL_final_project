@@ -165,13 +165,13 @@ The following diagram illustrates the primary and foreign key relationships betw
 
 <div align="center">
 
-<!-- Replace this image path with your actual ERD image -->
+<h3>Entity Relationship Diagram (ERD)</h3>
 
-<img src="images/bikestores_erd.png" width="100%" alt="BikeStores Entity Relationship Diagram">
-
-<sub>Figure 1. BikeStores relational database schema.</sub>
-
-</div>
+<p align="center">
+  <img src="./relational_diagram.JPG"
+       alt="BikeStores Relational Database Diagram"
+       width="900">
+</p>
 
 <h3>Relationship Summary</h3>
 
