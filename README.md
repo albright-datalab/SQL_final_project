@@ -332,7 +332,20 @@ We can look into what is driving that difference while also seeing how the avera
 
 For the comparison of the average sales I used the following query:
 
-*Insert average sales query here.*
+<p align="center">
+  <img src="./average%20sale%20per%20store%20script.JPG"
+       alt="Average Sale Per Store SQL Query"
+       width="850">
+</p>
+
+
+this returns a table  that shows all of the stores have similar average sales. 
+
+<p align="center">
+  <img src="./average%20sale%20table.JPG"
+       alt="Average Sale Table Results"
+       width="850">
+</p>
 
 ---
 
