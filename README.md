@@ -374,11 +374,7 @@ Total discount over all locations and all 3 years.
        width="850">
 </p>
 
-<p align="center">
-  <img src="./total%20discounted%20table.JPG"
-       alt="Total Discounted Table"
-       width="850">
-</p><p align="center">
+
   <img src="./total%20discounted%20table.JPG"
        alt="Total Discounted Table"
        width="850">
