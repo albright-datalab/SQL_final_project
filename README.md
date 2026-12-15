@@ -380,6 +380,8 @@ Total discount over all locations and all 3 years.
        width="850">
 </p>
 
+This information shows that we are actually seeing fairly high amounts of discounts being accumulated over the 3 years of data we have. Expanding from here I decided I would want to see how the discount value broke down per state. 
+
 <details open>
 <summary><strong>03. Average Sales and Discount Analysis</strong></summary>
 
