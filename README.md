@@ -31,7 +31,7 @@
 
 <div align="center">
 
-| [ Overview](#-project-overview) | [ Goals](#-project-goals) | [🗄️ Database](#️-database-structure) |
+| [ Overview](#-project-overview) | [ Goals](#-project-goals) | [Database](#️-database-structure) |
 |:---:|:---:|:---:|
 | [ Analysis](#-sql-analysis) | [ Insights](#-key-business-insights) | [ Tools](#️-tools--technologies) |
 
@@ -384,6 +384,12 @@ Average sale information based on state. Including sale price, discount info ie:
        alt="Discount Details Based on State"
        width="850">
 </p>
+
+<p align="center">
+  <img src="./total%20discounted%20by%20state%20table.JPG"
+       alt="Total Discounted by State Table"
+       width="850">
+</p>
 <details open>
 <summary><strong>04. Staff Sales Performance</strong></summary>
 
@@ -395,6 +401,12 @@ Name, state, and total sold amount for each of the staff.
        alt="Staff Order Revenue"
        width="850">
 </p>
+
+<p align="center">
+  <img src="./Staff%20orders%20table.JPG"
+       alt="Staff Orders Table"
+       width="850">
+</p>
 <details open>
 <summary><strong>05. Product Sales Analysis — 2018</strong></summary>
 
@@ -404,6 +416,12 @@ Products sold sorted by quantity and total revenue after discounts for the year 
 <p align="center">
   <img src="2018%20item%20sales%20and%20post%20discount%20revenue%20script.JPG"
        alt="2018 Item Sales and Post Discount Revenue"
+       width="850">
+</p>
+
+<p align="center">
+  <img src="./2018%20product%20revenue%20table.JPG"
+       alt="2018 Product Revenue Table"
        width="850">
 </p>
 <!-- ===================================================== -->
