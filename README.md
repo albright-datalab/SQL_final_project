@@ -373,6 +373,17 @@ Total discount over all locations and all 3 years.
        alt="Combined Discounts Over Three Years SQL Query"
        width="850">
 </p>
+
+<p align="center">
+  <img src="./total%20discounted%20table.JPG"
+       alt="Total Discounted Table"
+       width="850">
+</p><p align="center">
+  <img src="./total%20discounted%20table.JPG"
+       alt="Total Discounted Table"
+       width="850">
+</p>
+
 <details open>
 <summary><strong>03. Average Sales and Discount Analysis</strong></summary>
 
