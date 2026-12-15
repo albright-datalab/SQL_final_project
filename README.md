@@ -113,7 +113,7 @@ The project emphasizes practical SQL development, relational database design, an
 </td>
 <td width="50%" valign="top">
 
-<h3>📈 Business Insights</h3>
+<h3>Business Insights</h3>
 
 - Identify top-selling products.
 - Determine revenue contributors.
@@ -130,11 +130,11 @@ The project emphasizes practical SQL development, relational database design, an
 <!--                 DATABASE STRUCTURE                   -->
 <!-- ===================================================== -->
 
-<h2>🗄️ Database Structure</h2>
+<h2> Database Structure</h2>
 
 The BikeStores database consists of nine interconnected tables organized around retail transactions, product information, customer records, and store operations.
 
-<h3>📋 Database Tables</h3>
+<h3> Database Tables</h3>
 
 <table>
 <thead>
@@ -369,8 +369,8 @@ Total discount over all locations and all 3 years.
 
 </details>
 <p align="center">
-  <img src="./total%20combined%20discounts%203%20years%20script.JPG"
-       alt="Total Combined Discounts Over Three Years"
+  <img src="./combined%20discounts%203%20years%20script.JPG"
+       alt="Combined Discounts Over Three Years SQL Query"
        width="850">
 </p>
 <details open>
