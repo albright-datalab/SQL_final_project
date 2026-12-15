@@ -312,17 +312,15 @@ Those two queries were:
 
 **Query 2 — Customer locations**
 
-*Insert customer location query here.*
-
 Both returned the following states:
 
 | **CA** | **NY** | **TX** |
 |:---:|:---:|:---:|
 | **California** | **New York** | **Texas** |
 
-They both returned California, New York, and Texas as the only states with stores or customers in them.
+They both returned California, New York, and Texas as the only states with stores or customers in them. 
 
-This is useful because it can tell us that all of our income is concentrated on our stores. This means that we could run a business analysis to explore the feasibility of expanding to online sale options in addition to our stores.
+This is useful because it can tell us that all of our income is concentrated on our stores. This means that we could run a business analysis to explore the feasibility of expanding to online sale options in addition to our stores. 
 
 ---
 
