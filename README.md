@@ -304,7 +304,11 @@ Those two queries were:
 
 **Query 1 — Store locations**
 
-*Insert store location query here.*
+<p align="center">
+  <img src="store%20and%20customer%20state%20location%20script.JPG"
+       alt="Store and Customer State Locations"
+       width="850">
+</p>
 
 **Query 2 — Customer locations**
 
@@ -344,35 +348,55 @@ In the end the 5 query choices where as follows. NOTE-this is with a few confirm
 State locations of stores and customers and the number of orders associated with each state and number of employees.
 
 </details>
-
+<p align="center">
+  <img src="store%20and%20customer%20state%20location%20script.JPG"
+       alt="Store and Customer State Locations"
+       width="850">
+</p>
 <details open>
 <summary><strong>02. Total Discounts</strong></summary>
 
 Total discount over all locations and all 3 years.
 
 </details>
-
+<p align="center">
+  <img src="staff%20order%20revenue%20table%20script.JPG"
+       alt="Staff Order Revenue"
+       width="850">
+</p>
 <details open>
 <summary><strong>03. Average Sales and Discount Analysis</strong></summary>
 
 Average sale information based on state. Including sale price, discount info ie: min, max, avg, and the discounted sale information.
 
 </details>
-
+<p align="center">
+  <img src="discount%20details%20based%20on%20state%20script.JPG"
+       alt="Discount Details Based on State"
+       width="850">
+</p>
 <details open>
 <summary><strong>04. Staff Sales Performance</strong></summary>
 
 Name, state, and total sold amount for each of the staff.
 
 </details>
-
+<p align="center">
+  <img src="staff%20order%20revenue%20table%20script.JPG"
+       alt="Staff Order Revenue"
+       width="850">
+</p>
 <details open>
 <summary><strong>05. Product Sales Analysis — 2018</strong></summary>
 
 Products sold sorted by quantity and total revenue after discounts for the year 2018.
 
 </details>
-
+<p align="center">
+  <img src="2018%20item%20sales%20and%20post%20discount%20revenue%20script.JPG"
+       alt="2018 Item Sales and Post Discount Revenue"
+       width="850">
+</p>
 <!-- ===================================================== -->
 <!--                 KEY BUSINESS INSIGHTS                 -->
 <!-- ===================================================== -->
